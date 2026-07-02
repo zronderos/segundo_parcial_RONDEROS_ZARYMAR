@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+
+<AnchorPane id="AnchorPane" prefHeight="420.0" prefWidth="769.0" xmlns:fx="http://javafx.com/fxml/1" xmlns="http://javafx.com/javafx/26" fx:controller="sistemadeventasparcial2.VistaSistemaDeVentasParcial2Controller">
+   <children>
+      <VBox layoutX="6.0" layoutY="14.0" prefHeight="331.0" prefWidth="281.0" spacing="10.0">
+         <children>
+            <Label text="Productos" />
+            <TableView fx:id="tablaProductos" prefHeight="350.0" prefWidth="319.0">
+              <columns>
+                <TableColumn fx:id="colNombre" prefWidth="111.0" text="Nombre" />
+                <TableColumn fx:id="colPrecio" prefWidth="93.0" text="Precio" />
+                  <TableColumn fx:id="colStock" prefWidth="75.0" text="Stock" />
+              </columns>
+            </TableView>
+         </children>
+      </VBox>
+      <VBox layoutX="448.0" layoutY="18.0" prefHeight="313.0" prefWidth="281.0" spacing="10.0">
+         <children>
+            <Label prefHeight="17.0" prefWidth="58.0" text="Carrito" />
+            <ListView fx:id="listViewCarrito" prefHeight="268.0" prefWidth="281.0" />
+         </children>
+      </VBox>
+      <VBox alignment="CENTER" layoutX="306.0" layoutY="131.0" prefHeight="67.0" prefWidth="137.0">
+         <children>
+            <HBox prefHeight="35.0" prefWidth="115.0" spacing="10.0">
+               <children>
+                  <Label text="Cant:" />
+                  <TextField fx:id="txtCantidad" prefHeight="25.0" prefWidth="72.0" />
+               </children>
+            </HBox>
+            <Button mnemonicParsing="false" onAction="#agregar" prefHeight="28.0" prefWidth="83.0" text="Agregar" />
+         </children>
+      </VBox>
+      <Button layoutX="555.0" layoutY="338.0" mnemonicParsing="false" onAction="#confirmarCompra" prefHeight="35.0" prefWidth="152.0" text="Confirmar compra" />
+      <Label fx:id="lblMensaje" layoutX="14.0" layoutY="361.0" prefHeight="25.0" prefWidth="281.0" />
+   </children>
+</AnchorPane>
